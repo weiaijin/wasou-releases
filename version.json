@@ -1,6 +1,6 @@
 {
-  "versionCode": 300,
-  "versionName": "3.0.0",
-  "note": "1. 「系统版本」那一行点一下就是检查更新，有新版本会在行里标出来\n2. 打开 App 自动检查新版本，点「以后再说」后 12 小时内不再打扰",
+  "versionCode": 301,
+  "versionName": "3.0.1",
+  "note": "1. 系统版本行新增更新状态提示\n2. 打开 App 自动检查，点「以后再说」12 小时内不再打扰",
   "url": "https://gh-proxy.com/https://github.com/weiaijin/wasou-releases/releases/download/v300/app-debug.apk"
 }
